@@ -4,8 +4,6 @@
 </p>
 
 <p align="center">
-  <a href="https://anjanamadu.net" target="_blank">🌐 Website</a> • 
-  <a href="mailto:hello@anjanamadu.net">📧 Email</a> • 
   <a href="#">💼 LinkedIn</a> • 
   <a href="https://telegram.me/Anjana_Ma" target="_blank">💬 Telegram</a>
 </p>
